@@ -1,0 +1,34 @@
+[
+  {
+    "id": "iptv_org",
+    "type": "music",
+    "name": "IPTV-Pro",
+    "subtitle": "Ver transmisiones de IPTV",
+    "iconUrl": "https://avatars.githubusercontent.com/u/55937028",
+    "updateUrl": "https://api.github.com/repos/m-tki/echo-iptv-extension/releases"
+  },
+  {
+    "id": "echodown",
+    "type": "misc",
+    "name": "Descargador",
+    "subtitle": "Descarga",
+    "iconUrl": "https://cdn-images.dzcdn.net/images/cover/00e78b6d932527f79d2df3f4f694510b/264x264-000000-80-0-0.jpg",
+    "updateUrl": "https://api.github.com/repos/LuftVerbot/echo-echodown-extension/releases"
+  },
+  {
+    "id": "lyricstranslator",
+    "type": "letra",
+    "name": "Traductor de letras",
+    "subtitle": "Traducir letras con el Traductor de letras activado",
+    "iconUrl": "https://i.imgur.com/Lv07pqy.png",
+    "updateUrl": "https://api.github.com/repos/rebelonion/echo-lyrics-translator/releases"
+  },
+  {
+    "id": "genius_lyrics",
+    "type": "letra",
+    "name": "Genius",
+    "subtitle": "Ver letras con Genius",
+    "iconUrl": "https://play-lh.googleusercontent.com/e6-dZlTM-gJ2sFxFFs3X15O84HEv6jc9PQGgHtVTn7FP6lUXeEAkDl9v4RfVOwbSuQ=w480-h960-rw",
+    "updateUrl": "https://api.github.com/repos/shub39/echo-genius-extension/releases"
+  }
+]
